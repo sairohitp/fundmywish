@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/fundmywish",
+  "branch": "main",
+  "title": "FundMyWish",
+  "description": "Wish list with funding goals: add wishes, log contributions and track progress toward each goal, saved in your browser.",
+  "accent": "#0b7285",
+  "app": "https://sairohitp.github.io/fundmywish/"
+}
