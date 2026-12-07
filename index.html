@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wish list with funding goals and progress tracking, saved in your browser.">
+  <title>FundMyWish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>FundMyWish</h1>
+      <p class="sub">Set a goal for each wish and log what you put toward it.</p>
+    </header>
+
+    <form id="add" class="add">
+      <label>Wish <input name="name" required maxlength="60" placeholder="New laptop"></label>
+      <label>Goal amount <input name="goal" type="number" min="1" step="1" required inputmode="numeric" placeholder="60000"></label>
+      <button type="submit" class="primary">Add wish</button>
+    </form>
+
+    <p id="total" class="total"></p>
+    <ul id="wishes" class="wishes" aria-live="polite"></ul>
+  </main>
+
+  <template id="wish">
+    <li class="wish">
+      <div class="head"><h2></h2><button type="button" class="remove" aria-label="Remove wish">Remove</button></div>
+      <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+      <p class="numbers"></p>
+      <form class="give">
+        <label><span class="sr">Amount to add</span><input type="number" min="1" step="1" required inputmode="numeric" placeholder="Amount"></label>
+        <button type="submit">Add funds</button>
+      </form>
+    </li>
+  </template>
+  <script src="app.js"></script>
+</body>
+</html>
